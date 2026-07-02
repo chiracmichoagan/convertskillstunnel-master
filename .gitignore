@@ -1,0 +1,27 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.cache
+
+# Node modules (si vous ajoutez npm plus tard)
+node_modules/
+package-lock.json
+
+# Fichiers de build
+dist/
+build/

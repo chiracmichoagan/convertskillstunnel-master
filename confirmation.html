@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Confirmation - CONVERTSKILLS</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Barre de progression -->
+  <section style="background-color: var(--color-white); padding: var(--spacing-lg) 0; border-bottom: 1px solid #E0E0E0;">
+    <div class="container">
+      <div class="progress">
+        <div class="progress__step progress__step--completed">
+          <div class="progress__circle">1</div>
+          <span class="progress__label">Inscription</span>
+        </div>
+        <div class="progress__step progress__step--completed">
+          <div class="progress__circle">2</div>
+          <span class="progress__label">Qualification</span>
+        </div>
+        <div class="progress__step progress__step--completed">
+          <div class="progress__circle">3</div>
+          <span class="progress__label">Réservation</span>
+        </div>
+        <div class="progress__step progress__step--active">
+          <div class="progress__circle">✓</div>
+          <span class="progress__label">Confirmation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section héro confirmation -->
+  <section class="section section--hero">
+    <div class="container container--narrow">
+
+      <div style="text-align: center;">
+        <!-- Icône de succès -->
+        <div style="width: 100px; height: 100px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); color: var(--color-white); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--spacing-lg); box-shadow: 0 10px 30px rgba(45, 106, 79, 0.3); animation: scaleIn 0.5s ease-out;">
+          <i data-lucide="check" style="width: 50px; height: 50px; stroke-width: 3;"></i>
+        </div>
+        <style>
+          @keyframes scaleIn {
+            from {
+              transform: scale(0);
+              opacity: 0;
+            }
+            to {
+              transform: scale(1);
+              opacity: 1;
+            }
+          }
+        </style>
+
+        <!-- Titre -->
+        <h1 class="hero__title" style="margin-bottom: var(--spacing-md);">
+          Félicitations, <span data-user-name>votre rendez-vous</span> est confirmé !
+        </h1>
+
+        <!-- Message de confirmation -->
+        <div class="alert alert--success" style="text-align: left; max-width: 700px; margin: 0 auto var(--spacing-xl); border-left: 4px solid var(--color-accent);">
+          <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm);">
+            <div style="background: linear-gradient(135deg, #FF6B35 0%, #FF8555 100%); width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <i data-lucide="mail" style="width: 24px; height: 24px; color: white;"></i>
+            </div>
+            <h2 style="margin: 0; font-size: var(--text-xl);">
+              Vérifiez votre boîte email
+            </h2>
+          </div>
+          <p style="margin-bottom: var(--spacing-sm);">
+            Vous venez de recevoir un email de confirmation à l'adresse <strong data-user-email>votre email</strong> avec :
+          </p>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+              <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+              <span>Les détails de votre rendez-vous (date, heure, durée)</span>
+            </li>
+            <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+              <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+              <span>Le lien de visioconférence pour rejoindre l'audit</span>
+            </li>
+            <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+              <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+              <span>La possibilité d'ajouter l'événement à votre calendrier</span>
+            </li>
+            <li style="display: flex; align-items: start; gap: var(--spacing-xs);">
+              <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+              <span>Les informations pour reprogrammer si nécessaire</span>
+            </li>
+          </ul>
+        </div>
+
+        <p style="font-size: var(--text-lg); color: var(--color-gray-dark); margin-bottom: var(--spacing-md);">
+          Nous avons hâte d'analyser votre stratégie LinkedIn et de vous aider à <strong style="color: var(--color-primary);">transformer vos leads froids en clients qualifiés</strong>.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section préparation -->
+  <section class="section">
+    <div class="container container--narrow">
+
+      <div class="section__header">
+        <div style="display: flex; justify-content: center; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm);">
+          <div style="background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="target" style="width: 24px; height: 24px; color: white;"></i>
+          </div>
+          <h2 class="section__title" style="margin: 0;">Préparez votre audit pour en tirer le maximum</h2>
+        </div>
+        <p class="section__subtitle">
+          Quelques étapes simples pour que notre échange soit le plus productif possible
+        </p>
+      </div>
+
+      <div style="display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl);">
+
+        <div class="card" style="border-left: 4px solid var(--color-primary);">
+          <div style="display: flex; align-items: flex-start; gap: var(--spacing-md);">
+            <div style="flex-shrink: 0; width: 48px; height: 48px; background: linear-gradient(135deg, #FF6B35 0%, #FF8555 100%); color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="database" style="width: 24px; height: 24px;"></i>
+            </div>
+            <div>
+              <h3 class="card__title">Rassemblez vos données clés</h3>
+              <p style="color: var(--color-gray);">
+                Notez vos statistiques actuelles : nombre d'abonnés LinkedIn, taux de conversion actuel, nombre de leads mensuels. Même approximatifs, ces chiffres nous aideront.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="border-left: 4px solid var(--color-accent);">
+          <div style="display: flex; align-items: flex-start; gap: var(--spacing-md);">
+            <div style="flex-shrink: 0; width: 48px; height: 48px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="file-text" style="width: 24px; height: 24px;"></i>
+            </div>
+            <div>
+              <h3 class="card__title">Préparez des exemples concrets</h3>
+              <p style="color: var(--color-gray);">
+                Ayez sous la main : 2-3 posts LinkedIn récents, un exemple de message de prospection, votre séquence email actuelle (si elle existe).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="border-left: 4px solid var(--color-primary);">
+          <div style="display: flex; align-items: flex-start; gap: var(--spacing-md);">
+            <div style="flex-shrink: 0; width: 48px; height: 48px; background: linear-gradient(135deg, #FF6B35 0%, #FF8555 100%); color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="flag" style="width: 24px; height: 24px;"></i>
+            </div>
+            <div>
+              <h3 class="card__title">Définissez vos objectifs</h3>
+              <p style="color: var(--color-gray);">
+                Quel résultat concret souhaitez-vous atteindre dans les 3-6 prochains mois ? Plus de leads qualifiés ? Meilleur taux de conversion ? ROI plus élevé ?
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="border-left: 4px solid var(--color-accent);">
+          <div style="display: flex; align-items: flex-start; gap: var(--spacing-md);">
+            <div style="flex-shrink: 0; width: 48px; height: 48px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="video" style="width: 24px; height: 24px;"></i>
+            </div>
+            <div>
+              <h3 class="card__title">Testez votre connexion</h3>
+              <p style="color: var(--color-gray);">
+                Assurez-vous que votre micro et votre caméra fonctionnent. Prévoyez un endroit calme pour l'appel.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section Mini-diagnostic bonus -->
+  <section class="section section--alt">
+    <div class="container container--narrow">
+
+      <div class="section__header">
+        <span class="badge badge--primary">Bonus exclusif</span>
+        <h2 class="section__title mt-md">
+          Mini-diagnostic : Évaluez votre maturité en 2 minutes
+        </h2>
+        <p class="section__subtitle">
+          Répondez à ce questionnaire rapide pour recevoir une pré-analyse personnalisée avant l'audit. Vos réponses nous permettront de préparer des recommandations encore plus ciblées.
+        </p>
+      </div>
+
+      <div class="card mt-xl">
+        <form id="diagnosticForm" class="form" novalidate>
+
+          <!-- Question 1 -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              1. Avez-vous une stratégie de contenu LinkedIn définie et documentée ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="q1" value="Oui, documentée et suivie" required>
+                <span>Oui, documentée et suivie régulièrement</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q1" value="Oui, mais informelle" required>
+                <span>Oui, mais de manière informelle</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q1" value="Non, au fil de l'eau" required>
+                <span>Non, je publie au fil de l'eau</span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              2. Comment capturez-vous actuellement les leads depuis LinkedIn ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="q2" value="Formulaire automatisé" required>
+                <span>Via un formulaire ou landing page automatisée</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q2" value="Messages directs" required>
+                <span>Par messages LinkedIn directs uniquement</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q2" value="Pas de process" required>
+                <span>Pas de processus formalisé</span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              3. Utilisez-vous une séquence email de nurturing après la capture d'un lead ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="q3" value="Oui, automatisée" required>
+                <span>Oui, automatisée avec plusieurs étapes</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q3" value="Oui, manuelle" required>
+                <span>Oui, mais envoi manuel</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q3" value="Non" required>
+                <span>Non, pas de séquence de nurturing</span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              4. Mesurez-vous régulièrement vos indicateurs de performance (KPI) ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="q4" value="Oui, dashboard" required>
+                <span>Oui, j'ai un dashboard avec KPI suivis</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q4" value="Oui, occasionnellement" required>
+                <span>Oui, mais de manière occasionnelle</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q4" value="Non" required>
+                <span>Non, je ne mesure pas systématiquement</span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              5. Quel est votre principal frein à l'optimisation de vos conversions ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="q5" value="Manque de temps" required>
+                <span>Manque de temps pour mettre en place les actions</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q5" value="Manque de compétences" required>
+                <span>Manque de compétences techniques</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q5" value="Manque de budget" required>
+                <span>Budget limité pour les outils</span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="q5" value="Ne sais pas par où commencer" required>
+                <span>Je ne sais pas par où commencer</span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Bouton soumission -->
+          <button type="submit" class="btn btn--primary btn--large btn--full mt-lg">
+            Envoyer mes réponses et recevoir ma pré-analyse
+          </button>
+
+          <p class="text-center mt-sm" style="font-size: var(--text-sm); color: var(--color-gray);">
+            Ces réponses resteront confidentielles et serviront uniquement à personnaliser votre audit.
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section rappels -->
+  <section class="section">
+    <div class="container container--narrow">
+
+      <div class="card" style="background: linear-gradient(135deg, var(--color-light) 0%, var(--color-white) 100%); border: 2px solid var(--color-primary);">
+        <div style="display: flex; justify-content: center; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-lg);">
+          <div style="background: linear-gradient(135deg, #FF6B35 0%, #FF8555 100%); width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="calendar-clock" style="width: 24px; height: 24px; color: white;"></i>
+          </div>
+          <h2 class="card__title" style="margin: 0; font-size: var(--text-2xl);">
+            Vous recevrez des rappels avant l'audit
+          </h2>
+        </div>
+
+        <div style="display: grid; gap: var(--spacing-md);">
+          <div style="display: flex; align-items: center; gap: var(--spacing-md); padding: var(--spacing-sm); background: white; border-radius: 8px;">
+            <div style="flex-shrink: 0; width: 40px; height: 40px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="mail" style="width: 20px; height: 20px; color: white;"></i>
+            </div>
+            <div>
+              <strong>3 jours avant</strong> : Un email avec du contenu actionnable pour préparer l'audit
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: var(--spacing-md); padding: var(--spacing-sm); background: white; border-radius: 8px;">
+            <div style="flex-shrink: 0; width: 40px; height: 40px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="mail" style="width: 20px; height: 20px; color: white;"></i>
+            </div>
+            <div>
+              <strong>1 jour avant</strong> : Un rappel avec les points clés à avoir sous la main
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: var(--spacing-md); padding: var(--spacing-sm); background: white; border-radius: 8px;">
+            <div style="flex-shrink: 0; width: 40px; height: 40px; background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i data-lucide="mail" style="width: 20px; height: 20px; color: white;"></i>
+            </div>
+            <div>
+              <strong>Le jour J</strong> : Un dernier rappel 2h avant avec le lien de visio
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: var(--spacing-lg); padding-top: var(--spacing-lg); border-top: 1px solid var(--color-primary);">
+          <p style="color: var(--color-gray-dark);">
+            <strong>Besoin de reprogrammer ?</strong><br>
+            Répondez simplement à l'email de confirmation ou contactez-nous à<br>
+            <a href="mailto:contact@convertskills.com" style="color: var(--color-primary); text-decoration: underline;">contact@convertskills.com</a>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--color-gray-dark); color: var(--color-white); padding: var(--spacing-xl) 0;">
+    <div class="container">
+      <div style="text-align: center;">
+        <h3 style="color: var(--color-white); font-size: var(--text-xl); margin-bottom: var(--spacing-sm);">
+          CONVERTSKILLS
+        </h3>
+        <p style="color: var(--color-gray); margin-bottom: var(--spacing-md);">
+          Experts en conversion LinkedIn → Email → Vente pour PME tech et services
+        </p>
+        <p style="font-size: var(--text-sm); color: var(--color-gray);">
+          © 2026 CONVERTSKILLS. Tous droits réservés.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>

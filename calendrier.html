@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Réservation - CONVERTSKILLS</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Barre de progression -->
+  <section style="background-color: var(--color-white); padding: var(--spacing-lg) 0; border-bottom: 1px solid #E0E0E0;">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; max-width: 600px; margin: 0 auto;">
+
+        <div style="text-align: center; flex: 1;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--color-success); color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--spacing-xs);">✓</div>
+          <span style="font-size: var(--text-xs); color: var(--color-gray-600);">Inscription</span>
+        </div>
+
+        <div style="flex: 0 0 40px; height: 2px; background-color: var(--color-success); margin-bottom: 20px;"></div>
+
+        <div style="text-align: center; flex: 1;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--color-success); color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--spacing-xs);">✓</div>
+          <span style="font-size: var(--text-xs); color: var(--color-gray-600);">Qualification</span>
+        </div>
+
+        <div style="flex: 0 0 40px; height: 2px; background-color: var(--color-primary); margin-bottom: 20px;"></div>
+
+        <div style="text-align: center; flex: 1;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--color-primary); color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--spacing-xs); font-weight: bold;">3</div>
+          <span style="font-size: var(--text-xs); color: var(--color-gray-900); font-weight: 600;">Réservation</span>
+        </div>
+
+        <div style="flex: 0 0 40px; height: 2px; background-color: var(--color-gray-300); margin-bottom: 20px;"></div>
+
+        <div style="text-align: center; flex: 1;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--color-gray-300); color: var(--color-gray-600); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--spacing-xs); font-weight: bold;">4</div>
+          <span style="font-size: var(--text-xs); color: var(--color-gray-500);">Confirmation</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section principale -->
+  <section class="section">
+    <div class="container container--narrow">
+
+      <!-- En-tête -->
+      <div class="section__header">
+        <span class="badge badge--primary">Étape 3 sur 4</span>
+        <h1 class="section__title mt-md">
+          Choisissez votre créneau d'audit
+        </h1>
+        <p class="section__subtitle">
+          Sélectionnez la date et l'heure qui vous conviennent pour votre audit stratégique de 30-45 minutes.
+        </p>
+      </div>
+
+      <!-- Récapitulatif -->
+      <div class="card mt-xl" style="background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-white) 100%); border-left: 4px solid var(--color-primary);">
+        <h3 style="font-size: var(--text-xl); margin-bottom: var(--spacing-md); color: var(--color-gray-900);">
+          📋 Récapitulatif de votre audit
+        </h3>
+        <div style="display: grid; gap: var(--spacing-sm);">
+          <div style="display: flex; gap: var(--spacing-sm);">
+            <span style="font-weight: 600; color: var(--color-gray-700); min-width: 100px;">Durée :</span>
+            <span style="color: var(--color-gray-800);">30-45 minutes</span>
+          </div>
+          <div style="display: flex; gap: var(--spacing-sm);">
+            <span style="font-weight: 600; color: var(--color-gray-700); min-width: 100px;">Format :</span>
+            <span style="color: var(--color-gray-800);">Visioconférence (lien envoyé par email)</span>
+          </div>
+          <div style="display: flex; gap: var(--spacing-sm);">
+            <span style="font-weight: 600; color: var(--color-gray-700); min-width: 100px;">Objectif :</span>
+            <span style="color: var(--color-gray-800);">Diagnostic complet + plan d'action personnalisé</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone de contenu pour l'agenda -->
+      <div class="card mt-xl">
+        <h3 style="font-size: var(--text-xl); margin-bottom: var(--spacing-md); color: var(--color-gray-900);">
+          📅 Sélectionnez votre créneau
+        </h3>
+
+        <!-- Instructions pour l'intégration Calendly/TidyCal -->
+        <div style="background-color: var(--color-gray-100); padding: var(--spacing-xl); border-radius: var(--radius-md); margin-bottom: var(--spacing-lg);">
+          <p style="font-weight: 600; margin-bottom: var(--spacing-sm); color: var(--color-gray-900);">
+            💡 Instructions d'intégration :
+          </p>
+          <p style="color: var(--color-gray-700); margin-bottom: var(--spacing-md); line-height: var(--line-height-relaxed);">
+            Intégrez ici votre outil de réservation (Calendly, TidyCal, Cal.com, etc.). Voici les étapes :
+          </p>
+
+          <ol style="list-style: decimal; margin-left: var(--spacing-xl); color: var(--color-gray-700); line-height: var(--line-height-relaxed);">
+            <li style="margin-bottom: var(--spacing-sm);">
+              <strong>Calendly :</strong> Copiez le code d'intégration depuis Calendly &gt; Share &gt; Add to Website
+            </li>
+            <li style="margin-bottom: var(--spacing-sm);">
+              <strong>TidyCal :</strong> Utilisez le lien de booking et intégrez-le dans un iframe
+            </li>
+            <li style="margin-bottom: var(--spacing-sm);">
+              <strong>Cal.com :</strong> Utilisez le widget d'intégration fourni dans les paramètres
+            </li>
+          </ol>
+
+          <p style="margin-top: var(--spacing-md); padding: var(--spacing-md); background-color: var(--color-white); border-radius: var(--radius-sm); border-left: 3px solid var(--color-primary);">
+            <strong>Exemple d'intégration Calendly :</strong><br>
+            <code style="font-size: var(--text-sm); color: var(--color-secondary);">
+              &lt;div class="calendly-inline-widget" data-url="https://calendly.com/VOTRE-LIEN" style="min-width:320px;height:700px;"&gt;&lt;/div&gt;<br>
+              &lt;script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async&gt;&lt;/script&gt;
+            </code>
+          </p>
+        </div>
+
+        <!-- Placeholder pour le calendrier - à remplacer par votre intégration -->
+        <div id="calendar-widget" style="min-height: 600px; border: 2px dashed var(--color-gray-300); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; background-color: var(--color-gray-100);">
+          <div style="text-align: center; padding: var(--spacing-2xl);">
+            <div style="font-size: 4rem; margin-bottom: var(--spacing-md);">📅</div>
+            <p style="font-size: var(--text-lg); font-weight: 600; color: var(--color-gray-700); margin-bottom: var(--spacing-sm);">
+              Intégration du calendrier à ajouter ici
+            </p>
+            <p style="color: var(--color-gray-600); max-width: 400px; margin: 0 auto;">
+              Remplacez ce placeholder par votre widget Calendly, TidyCal ou autre solution de réservation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ce qui sera couvert -->
+      <div class="card mt-xl">
+        <h3 style="font-size: var(--text-xl); margin-bottom: var(--spacing-lg); color: var(--color-gray-900);">
+          🎯 Ce qui sera couvert pendant l'audit
+        </h3>
+
+        <div style="display: grid; gap: var(--spacing-md);">
+
+          <div style="display: flex; gap: var(--spacing-md); align-items: start;">
+            <span style="flex-shrink: 0; width: 28px; height: 28px; background-color: var(--color-accent); color: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: var(--text-sm);">1</span>
+            <div>
+              <strong style="color: var(--color-gray-900); display: block; margin-bottom: var(--spacing-xs);">Analyse de votre parcours LinkedIn actuel</strong>
+              <p style="color: var(--color-gray-600); font-size: var(--text-sm); line-height: var(--line-height-relaxed);">
+                Nous passerons en revue votre stratégie de contenu, votre engagement, et comment vous générez des leads actuellement.
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--spacing-md); align-items: start;">
+            <span style="flex-shrink: 0; width: 28px; height: 28px; background-color: var(--color-accent); color: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: var(--text-sm);">2</span>
+            <div>
+              <strong style="color: var(--color-gray-900); display: block; margin-bottom: var(--spacing-xs);">Diagnostic de votre tunnel de conversion</strong>
+              <p style="color: var(--color-gray-600); font-size: var(--text-sm); line-height: var(--line-height-relaxed);">
+                Identification des points de friction entre LinkedIn, email et vente. Où perdez-vous vos prospects ?
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--spacing-md); align-items: start;">
+            <span style="flex-shrink: 0; width: 28px; height: 28px; background-color: var(--color-accent); color: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: var(--text-sm);">3</span>
+            <div>
+              <strong style="color: var(--color-gray-900); display: block; margin-bottom: var(--spacing-xs);">Plan d'action concret et priorisé</strong>
+              <p style="color: var(--color-gray-600); font-size: var(--text-sm); line-height: var(--line-height-relaxed);">
+                Recommandations actionnables pour améliorer votre taux de conversion, avec priorités claires.
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--spacing-md); align-items: start;">
+            <span style="flex-shrink: 0; width: 28px; height: 28px; background-color: var(--color-accent); color: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: var(--text-sm);">4</span>
+            <div>
+              <strong style="color: var(--color-gray-900); display: block; margin-bottom: var(--spacing-xs);">Recommandations d'outils et d'automatisation</strong>
+              <p style="color: var(--color-gray-600); font-size: var(--text-sm); line-height: var(--line-height-relaxed);">
+                Quels outils mettre en place pour automatiser votre nurturing et maximiser votre ROI.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Message d'encouragement -->
+      <div style="text-align: center; margin-top: var(--spacing-2xl); padding: var(--spacing-xl); background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-white) 100%); border-radius: var(--radius-lg);">
+        <p style="font-size: var(--text-lg); color: var(--color-gray-700); margin-bottom: var(--spacing-sm);">
+          <strong style="color: var(--color-primary);">Dernière étape !</strong>
+        </p>
+        <p style="color: var(--color-gray-600);">
+          Après avoir sélectionné votre créneau, vous recevrez une confirmation par email avec le lien de la visioconférence et un questionnaire préparatoire pour maximiser la valeur de l'audit.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--color-gray-dark); color: var(--color-white); padding: var(--spacing-xl) 0; margin-top: var(--spacing-3xl);">
+    <div class="container">
+      <div style="text-align: center;">
+        <h3 style="color: var(--color-white); font-size: var(--text-xl); margin-bottom: var(--spacing-sm);">
+          CONVERTSKILLS
+        </h3>
+        <p style="color: var(--color-gray); margin-bottom: var(--spacing-md);">
+          Experts en conversion LinkedIn → Email → Vente pour PME tech et services
+        </p>
+        <p style="font-size: var(--text-sm); color: var(--color-gray);">
+          © 2026 CONVERTSKILLS. Tous droits réservés.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <parameter name="content"><script>
+    // Redirect to confirmation page after calendar booking
+    // This will be triggered by your calendar tool's webhook or confirmation event
+
+    // Example: Listen for Calendly event
+    window.addEventListener('message', function(e) {
+      if (e.data.event && e.data.event.indexOf('calendly') === 0) {
+        if (e.data.event === 'calendly.event_scheduled') {
+          // Save booking info
+          localStorage.setItem('convertskills_booked', 'true');
+          // Redirect to confirmation
+          window.location.href = 'confirmation.html';
+        }
+      }
+    });
+  </script>
+  <script src="scripts/main.js"></script>
+
+</body>
+</html>

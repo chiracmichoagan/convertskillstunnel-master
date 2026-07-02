@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Qualification - CONVERTSKILLS</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Barre de progression -->
+  <section style="background-color: var(--color-white); padding: var(--spacing-lg) 0; border-bottom: 1px solid #E0E0E0;">
+    <div class="container">
+      <div class="progress">
+        <div class="progress__step progress__step--completed">
+          <div class="progress__circle">1</div>
+          <span class="progress__label">Inscription</span>
+        </div>
+        <div class="progress__step progress__step--active">
+          <div class="progress__circle">2</div>
+          <span class="progress__label">Qualification</span>
+        </div>
+        <div class="progress__step">
+          <div class="progress__circle">3</div>
+          <span class="progress__label">Réservation</span>
+        </div>
+        <div class="progress__step">
+          <div class="progress__circle">4</div>
+          <span class="progress__label">Confirmation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section principale -->
+  <section class="section">
+    <div class="container container--narrow">
+
+      <!-- En-tête -->
+      <div class="section__header">
+        <span class="badge badge--primary">Étape 2 sur 4</span>
+        <h1 class="section__title mt-md">
+          Aidez-nous à personnaliser votre audit
+        </h1>
+        <p class="section__subtitle">
+          Répondez à ces quelques questions pour que nous puissions préparer un audit parfaitement adapté à votre situation et maximiser la valeur de notre échange.
+        </p>
+      </div>
+
+      <!-- Carte avec formulaire -->
+      <div class="card mt-xl">
+        <form id="qualificationForm" class="form" novalidate>
+
+          <!-- Question 1 : Secteur -->
+          <div class="form__group">
+            <label for="secteur" class="form__label form__label--required">
+              Dans quel secteur opère votre entreprise ?
+            </label>
+            <select
+              id="secteur"
+              name="secteur"
+              class="form__select"
+              required
+            >
+              <option value="">Sélectionnez votre secteur</option>
+              <option value="SaaS B2B">SaaS B2B</option>
+              <option value="Conseil en stratégie">Conseil en stratégie</option>
+              <option value="Conseil en transformation digitale">Conseil en transformation digitale</option>
+              <option value="Agence digitale">Agence digitale / Marketing</option>
+              <option value="Services IT">Services IT / Développement</option>
+              <option value="Formation professionnelle">Formation professionnelle</option>
+              <option value="Autre tech/services">Autre tech/services</option>
+            </select>
+            <span class="form__error"></span>
+            <span class="form__help">Cela nous aide à comprendre votre contexte et vos enjeux spécifiques.</span>
+          </div>
+
+          <!-- Question 2 : Maturité digitale -->
+          <div class="form__group">
+            <label class="form__label form__label--required">
+              Quelle est votre maturité en marketing digital ?
+            </label>
+            <div class="form__radio-group">
+              <label class="form__radio">
+                <input type="radio" name="maturite" value="Débutant" required>
+                <span>
+                  <strong>Débutant</strong> - Présence LinkedIn récente, peu d'outils en place
+                </span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="maturite" value="Intermédiaire" required>
+                <span>
+                  <strong>Intermédiaire</strong> - Audience établie, quelques outils, mais peu d'automatisation
+                </span>
+              </label>
+              <label class="form__radio">
+                <input type="radio" name="maturite" value="Avancé" required>
+                <span>
+                  <strong>Avancé</strong> - Stack marketing mature, besoin d'optimisation de la conversion
+                </span>
+              </label>
+            </div>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 3 : Challenge principal -->
+          <div class="form__group">
+            <label for="challenge" class="form__label form__label--required">
+              Quel est votre défi prioritaire aujourd'hui ?
+            </label>
+            <select
+              id="challenge"
+              name="challenge"
+              class="form__select"
+              required
+            >
+              <option value="">Sélectionnez votre défi principal</option>
+              <option value="Taux de conversion faible">Taux de conversion trop faible (< 5%)</option>
+              <option value="Leads froids">Leads LinkedIn qui ne s'engagent pas</option>
+              <option value="Pas de nurturing">Absence de nurturing structuré</option>
+              <option value="Pas d'automatisation">Manque d'automatisation et de suivi</option>
+              <option value="ROI insuffisant">ROI marketing insuffisant</option>
+              <option value="Churn élevé">Churn client trop élevé</option>
+              <option value="Autre">Autre défi</option>
+            </select>
+            <span class="form__error"></span>
+            <span class="form__help">Nous concentrerons l'audit sur ce point prioritaire.</span>
+          </div>
+
+          <!-- Question 4 : Taille de l'audience -->
+          <div class="form__group">
+            <label for="audience" class="form__label form__label--required">
+              Quelle est approximativement la taille de votre audience LinkedIn ?
+            </label>
+            <select
+              id="audience"
+              name="audience"
+              class="form__select"
+              required
+            >
+              <option value="">Sélectionnez une fourchette</option>
+              <option value="< 5 000">Moins de 5 000 abonnés</option>
+              <option value="5 000 - 10 000">5 000 - 10 000 abonnés</option>
+              <option value="10 000 - 20 000">10 000 - 20 000 abonnés</option>
+              <option value="20 000 - 50 000">20 000 - 50 000 abonnés</option>
+              <option value="> 50 000">Plus de 50 000 abonnés</option>
+            </select>
+            <span class="form__error"></span>
+          </div>
+
+          <!-- Question 5 : Outils actuels -->
+          <div class="form__group">
+            <label class="form__label">
+              Quels outils utilisez-vous actuellement ? (optionnel)
+            </label>
+            <div class="form__checkbox-group">
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="LinkedIn Sales Navigator">
+                <span>LinkedIn Sales Navigator</span>
+              </label>
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="HubSpot">
+                <span>HubSpot</span>
+              </label>
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="Mailchimp">
+                <span>Mailchimp / Sendinblue</span>
+              </label>
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="Zapier">
+                <span>Zapier / Make</span>
+              </label>
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="CRM">
+                <span>CRM (Salesforce, Pipedrive, autre)</span>
+              </label>
+              <label class="form__checkbox">
+                <input type="checkbox" name="outils[]" value="Aucun">
+                <span>Aucun outil spécifique</span>
+              </label>
+            </div>
+            <span class="form__help">Cela nous permettra d'adapter nos recommandations à votre stack actuelle.</span>
+          </div>
+
+          <!-- Question 6 : Attentes -->
+          <div class="form__group">
+            <label for="attentes" class="form__label">
+              Qu'attendez-vous spécifiquement de cet audit ? (optionnel)
+            </label>
+            <textarea
+              id="attentes"
+              name="attentes"
+              class="form__textarea"
+              placeholder="Ex : Comprendre pourquoi mes leads LinkedIn ne répondent pas à mes emails, avoir une stratégie de nurturing concrète, savoir quels outils choisir..."
+              rows="4"
+            ></textarea>
+            <span class="form__error"></span>
+            <span class="form__help">Plus vous êtes précis, plus l'audit sera personnalisé.</span>
+          </div>
+
+          <!-- Bouton de soumission -->
+          <button type="submit" class="btn btn--primary btn--large btn--full mt-lg">
+            Continuer vers la réservation →
+          </button>
+
+        </form>
+      </div>
+
+      <!-- Message de préparation -->
+      <div class="alert alert--success mt-xl" style="border-left: 4px solid var(--color-accent);">
+        <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm);">
+          <div style="background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <i data-lucide="target" style="width: 22px; height: 22px; color: white;"></i>
+          </div>
+          <h3 style="margin: 0; font-size: var(--text-lg);">
+            Ce qui vous attend lors de l'audit
+          </h3>
+        </div>
+        <ul style="list-style: none; padding: 0; margin: var(--spacing-sm) 0 0 0;">
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Analyse détaillée de votre parcours LinkedIn → Email → Vente</span>
+          </li>
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Identification des points de friction qui bloquent vos conversions</span>
+          </li>
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Plan d'action concret et priorisé pour augmenter votre taux de conversion</span>
+          </li>
+          <li style="display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Recommandations d'outils et d'automatisation adaptés à votre budget</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--color-gray-light); padding: var(--spacing-lg) 0; margin-top: var(--spacing-3xl);">
+    <div class="container">
+      <div style="text-align: center;">
+        <p style="font-size: var(--text-sm); color: var(--color-gray);">
+          © 2026 CONVERTSKILLS. Tous droits réservés.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>
